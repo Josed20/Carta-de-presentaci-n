@@ -1,23 +1,43 @@
 <template>
-  <q-page class="q-pa-xl">
-    <div class="column items-start items-md-center q-gutter-y-xl">
-      <div class="text-h3 text-weight-bold">Tu Nombre</div>
-      <div class="text-subtitle1 text-grey-7">Desarrollador Web · Vue · Quasar</div>
+  <q-page class="q-pa-md">
+    <div id="inicio" class="q-mx-auto q-pa-md" style="max-width: 1000px;">
+      <HeroSection />
+    </div>
 
-      <div class="row q-col-gutter-md">
-        <div class="col-auto">
-          <q-btn color="primary" label="Ver Proyectos" to="/projects" />
-        </div>
-        <div class="col-auto">
-          <q-btn flat color="primary" label="Contactar" to="/contact" />
-        </div>
-      </div>
+    <div id="sobre-mi" class="q-mx-auto q-pa-xl" style="max-width: 1000px;" data-aos="fade-up">
+      <AboutSection />
+    </div>
+
+    <div id="habilidades" class="q-mx-auto q-pa-xl bg-alt" style="max-width: 1100px;" data-aos="fade-up">
+      <SkillsSection />
+    </div>
+
+    <div id="experiencia" class="q-mx-auto q-pa-xl" style="max-width: 1000px;" data-aos="fade-up">
+      <ExperienceSection />
+    </div>
+
+    <div id="proyectos" class="q-mx-auto q-pa-xl" style="max-width: 1000px;" data-aos="fade-up">
+      <ProjectsSection />
+    </div>
+
+    <div id="testimonios" class="q-mx-auto q-pa-xl bg-alt" style="max-width: 1000px;" data-aos="fade-in">
+      <TestimonialsSection />
+    </div>
+
+    <div id="contacto" class="q-mx-auto q-pa-xl" style="max-width: 900px;" data-aos="fade-up">
+      <ContactSection />
     </div>
   </q-page>
+
 </template>
 
 <script setup>
-defineOptions({
-  name: 'IndexPage'
-})
+import HeroSection from 'components/HeroSection.vue'
+import AboutSection from 'components/AboutSection.vue'
+import SkillsSection from 'components/SkillsSection.vue'
+import ExperienceSection from 'components/ExperienceSection.vue'
+import ProjectsSection from 'components/ProjectsSection.vue'
+import TestimonialsSection from 'components/TestimonialsSection.vue'
+import ContactSection from 'components/ContactSection.vue'
+defineOptions({ name: 'IndexPage' })
 </script>

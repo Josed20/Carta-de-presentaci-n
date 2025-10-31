@@ -1,1 +1,47 @@
 // app global css in SCSS form
+
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+@import 'aos/dist/aos.css';
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background-color: #0B132B; // secondary brand
+	color: #e5e7eb;
+}
+
+h1, h2, h3, h4, h5, h6,
+.text-title {
+	font-family: 'Poppins', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.text-primary {
+	color: #F66B0E !important;
+}
+.bg-primary {
+	background-color: #F66B0E !important;
+}
+.bg-secondary {
+	background-color: #0B132B !important;
+}
+
+/* Helpers */
+.flex { display: flex; }
+.flex-center { align-items: center; justify-content: center; }
+.column { flex-direction: column; }
+
+/* Particles layer */
+.particles-bg {
+	position: fixed;
+	inset: 0;
+	z-index: 0; // content will sit above
+}
+
+.content-elevated {
+	position: relative;
+	z-index: 1;
+}
+

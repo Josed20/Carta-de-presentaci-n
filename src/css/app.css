@@ -1,0 +1,73 @@
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: #ffffff;
+  color: #334155; /* neutral text */
+  letter-spacing: 0.4px;
+  line-height: 1.6;
+}
+
+/* Typography helpers */
+.font-poppins { font-family: 'Poppins', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.font-inter { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+
+/* Brand helpers (match Quasar brand) */
+.text-primary { color: #2563EB !important; }
+.bg-primary { background: #2563EB !important; }
+.text-secondary { color: #1E293B !important; }
+.bg-secondary { background: #1E293B !important; }
+.text-accent { color: #22C55E !important; }
+.bg-accent { background: #22C55E !important; }
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(90deg, #2563EB, #22C55E);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Typography helpers and hierarchy */
+.font-poppins { font-family: 'Poppins', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.font-inter { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.hero-title { font-size: 2.8rem; line-height: 1.2; }
+.subtitle-strong { font-size: 1.6rem; color: #2563EB; }
+.text-body { font-size: 1rem; color: #334155; }
+
+/* Global smooth transitions for common interactive elements */
+.q-btn, .q-card, a { transition: all 0.3s ease-in-out; }
+.q-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 12px rgba(37,99,235,0.3); }
+.q-card:hover { transform: scale(1.03); box-shadow: 0 14px 28px rgba(2, 6, 23, 0.12); }
+
+/* CTA gradient style helper */
+.btn-gradient {
+  border-radius: 10px;
+  background: linear-gradient(90deg, #2563EB, #22C55E) !important;
+  font-weight: 600;
+}
+
+/* Fade-slide transition */
+.fade-slide-enter-active { transition: all 0.6s ease; }
+.fade-slide-enter-from { opacity: 0; transform: translateY(20px); }
+
+/* Hero background subtle parallax */
+.hero-bg {
+  background: radial-gradient(1200px 600px at top right, rgba(37,99,235,0.08), transparent),
+              radial-gradient(800px 400px at bottom left, rgba(34,197,94,0.06), transparent);
+  background-attachment: fixed;
+}
+/* Alternate light background for section separation */
+.bg-alt { background: #F8FAFC !important; }
+
+/* Motion */
+.q-btn, .q-card {
+  transition: all 0.3s ease;
+}
+.q-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Spacing helpers */
+.flex { display: flex; }
+.flex-center { align-items: center; justify-content: center; }
+.column { flex-direction: column; }
